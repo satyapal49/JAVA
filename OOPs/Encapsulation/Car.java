@@ -22,9 +22,8 @@ public class Car {
         setSpeed(speed + howMuch);
     }
 
-    void increaseSpeed(int howMuch){
-        if(speed > 0)
-        setSpeed(speed + howMuch);
+    void decreaseSpeed(int howMuch){
+        setSpeed(speed - howMuch);
     }
     
 }

@@ -13,6 +13,7 @@ public class Maruti {
 
         bmw.increaseSpeed(345);
         audi.increaseSpeed(454);
+        audi.decreaseSpeed(1);
 
         System.out.println(bmw.getSpeed());
         System.out.println(audi.getSpeed());
