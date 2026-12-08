@@ -8,10 +8,16 @@ public class Car {
         System.out.println("Engine Started");
     }
 
+    Car(int speed){
+        this.speed = speed; // constructor
+    }
+
     void setSpeed(int speed){
         if(speed > 0)
         this.speed = speed;
     };
+
+    
 
     int getSpeed(){
         return speed;
@@ -25,5 +31,7 @@ public class Car {
     void decreaseSpeed(int howMuch){
         setSpeed(speed - howMuch);
     }
+
+    
     
 }
