@@ -8,6 +8,10 @@ public class Car {
         System.out.println("Engine Started");
     }
 
+    Car(){
+        this(5); // default constructor
+    }
+
     Car(int speed){
         this.speed = speed; // constructor
     }
