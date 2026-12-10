@@ -1,6 +1,8 @@
 package OOPs.Encapsulation;
 
-// This class demonstrates encapsulation by keeping the feet and inches fields private and providing public getter methods to access their values. The constructor takes an integer value representing inches and calculates the corresponding feet and inches, ensuring that negative values are handled appropriately.
+// This class demonstrates encapsulation by keeping the feet and inches fields private and providing
+// public getter methods to access their values. The constructor takes an integer value representing
+// inches and calculates the corresponding feet and inches, ensuring that negative values are handled appropriately.
 public class Dimension {
     private int feet;
     private int inches;
